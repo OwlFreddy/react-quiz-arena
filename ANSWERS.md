@@ -16,7 +16,9 @@ actually: since there is no 'question.jsx' (without the s), the app could not fi
 P3: C, because of the misspelling, the file doesn't know what the type if effect it should run. Causing it to go blank.
 actually: because it's not one of the functions that are listen under quizReducers functions, it defaults immediately to the default, which is the error handling.
 
-P4:
+P4: A, because we clicked the wrong option, using the if else statement, it adds our score (0), onto the scoreboard as well as change the color of all the answers, unpicked 'wrong' answers fade out (still visible) and if the correct answer was unpicked, would be highlighted green always.
+actually: given this if statement "if (i === answer) return 'border-red-500 bg-red-50'" when we choose the wrong answer, regardless which option it is, as long as it's not the CORRECT answer it will return a red highlight.
+
 P5:
 P6:
 P7:
