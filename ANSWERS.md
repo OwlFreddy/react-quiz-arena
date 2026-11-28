@@ -21,9 +21,15 @@ actually: given this if statement "if (i === answer) return 'border-red-500 bg-r
 
 P5: B, because nextref.current is already being called.
 actually: the error is being called because nextRef.current is null, when we click an answer, react hasn't rendered in the next button yet which is why nextRef.current.focus() might execute while nextref.current may still be null.
-P6:
-P7:
+
+P6: B, when finishing before the timer, the timer is gets cleared and shows the same finish screen with the scores and play again button. Basically cleaning up the effect.
+actually: because it has a function built in, it clears by itself either when the timer hits zero or when the user finishes before the alloted time.
+
+P7: B, just like in p1, because of strict mode, it runs the effect twice in development, causing timers useeffect to run twice.
+actually: because of restrictmode the effect ran twice causing it to run twice as fast.
+
 P8:
+
 P9:
 P10:
 
