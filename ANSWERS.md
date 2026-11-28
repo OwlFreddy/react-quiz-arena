@@ -7,9 +7,15 @@ GitHub username: OwlFreddy
 Write each answer BEFORE you run the code. Do not change an answer after you run it:
 a wrong prediction with a correct explanation of what really happened still earns 1 point.
 
-P1:
-P2:
-P3:
+P1: B, because strict mode on main.jsx can run the useEffect twice in development, causing two fetch requests
+actually: 2 requests appeared in the network tab because reactstrictmode triggered another effect in development
+
+P2: B, because of the misspelling of the file direction.
+actually: since there is no 'question.jsx' (without the s), the app could not find it and immediately pivots to the error message, which is "Could not load the questions."
+
+P3: C, because of the misspelling, the file doesn't know what the type if effect it should run. Causing it to go blank.
+actually: because it's not one of the functions that are listen under quizReducers functions, it defaults immediately to the default, which is the error handling.
+
 P4:
 P5:
 P6:
