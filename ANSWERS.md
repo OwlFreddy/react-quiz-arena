@@ -31,7 +31,9 @@ actually: because of restrictmode the effect ran twice causing it to run twice a
 P8: B, because each state is it's own state. 
 actually: because even if they have the same storage their react states are separate meaning one doesn't update the other automatically right away.
 
-P9:
+P9: C, because each individual keystrokes update the name state where in which each state updates causes the page to render again.
+actually: because of reactstrictmode development renders components twice, and since Ana is three keystrokes, it in total becomes 6 times that sorting becomes logged.
+
 P10:
 
 ## Part C · Bug hunt
