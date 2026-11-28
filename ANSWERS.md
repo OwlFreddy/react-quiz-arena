@@ -28,7 +28,8 @@ actually: because it has a function built in, it clears by itself either when th
 P7: B, just like in p1, because of strict mode, it runs the effect twice in development, causing timers useeffect to run twice.
 actually: because of restrictmode the effect ran twice causing it to run twice as fast.
 
-P8:
+P8: B, because each state is it's own state. 
+actually: because even if they have the same storage their react states are separate meaning one doesn't update the other automatically right away.
 
 P9:
 P10:
