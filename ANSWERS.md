@@ -19,7 +19,8 @@ actually: because it's not one of the functions that are listen under quizReduce
 P4: A, because we clicked the wrong option, using the if else statement, it adds our score (0), onto the scoreboard as well as change the color of all the answers, unpicked 'wrong' answers fade out (still visible) and if the correct answer was unpicked, would be highlighted green always.
 actually: given this if statement "if (i === answer) return 'border-red-500 bg-red-50'" when we choose the wrong answer, regardless which option it is, as long as it's not the CORRECT answer it will return a red highlight.
 
-P5:
+P5: B, because nextref.current is already being called.
+actually: the error is being called because nextRef.current is null, when we click an answer, react hasn't rendered in the next button yet which is why nextRef.current.focus() might execute while nextref.current may still be null.
 P6:
 P7:
 P8:
